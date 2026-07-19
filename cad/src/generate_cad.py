@@ -33,7 +33,7 @@ def main():
  parts=components(a.scale);out=ROOT/'exports';[d.mkdir(parents=True,exist_ok=True) for d in [out/'stl',out/'obj',out/'glb',out/'step',out/'3mf',out/'print-plates']]
  for n,d,_ in parts:write_stl(out/'stl'/f'{n}.stl',n,d)
  write_obj(out/'obj'/'tent-assembled.obj',parts);write_obj(out/'obj'/'tent-exploded.obj',[(n,d,(i%5*60,i//5*60,0)) for i,(n,d,_) in enumerate(parts)]);write_glb(out/'glb'/'tent-web.glb',parts)
- metadata={"scale":a.scale,"fullScaleMm":[8000,8000,3000],"modelMm":[8000/a.scale,8000/a.scale,3000/a.scale],"components":[{"name":n,"dimensionsMm":d,"quantity":4 if n=='corner-post' else 2 if n in ('intermediate-post','perimeter-beam','roof-frame','wall-panel') else 1} for n,d,_ in parts],"unsupportedExports":{"STEP":"CadQuery/OpenCascade not installed","3MF":"3MF library not installed; STL source provided"}}
+ metadata={"scale":a.scale,"fullScaleMm":[8000,8000,3000],"modelMm":[8000/a.scale,8000/a.scale,3000/a.scale],"doors":CFG["doors"],"lights":CFG["lights"],"components":[{"name":n,"dimensionsMm":d,"quantity":4 if n=='corner-post' else 2 if n in ('intermediate-post','perimeter-beam','roof-frame','wall-panel') else 1} for n,d,_ in parts],"unsupportedExports":{"STEP":"CadQuery/OpenCascade not installed","3MF":"3MF library not installed; STL source provided"}}
  (out/'geometry-metadata.json').write_text(json.dumps(metadata,indent=2));(out/'step'/'README.txt').write_text('STEP generation requires CadQuery. Install cadquery then extend this reproducible generator.\n');(out/'3mf'/'README.txt').write_text('3MF generation is unavailable without a 3MF writer. Import supplied STL files into your slicer and save as 3MF.\n')
  plates={};
  for i,(n,d,_) in enumerate(parts):plates.setdefault(f'plate-{i//6+1:02}',[]).append(n)

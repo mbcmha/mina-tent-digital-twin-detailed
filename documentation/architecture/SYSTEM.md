@@ -3,7 +3,8 @@
 ## Assumptions
 
 - Metric full-scale geometry is 8,000 × 8,000 × 3,000 mm. Default 1:20 model is 400 × 400 × 150 mm and splits into four 200 × 200 mm base quadrants.
-- Doors are centred on south and east walls, 1,000 × 2,100 mm full scale.
+- Both 1,000 × 2,100 mm doors are positioned side-by-side on the south wall at ±1.4 m from centre.
+- Four ceiling lights are distributed in a 2 × 2 grid. `light-01` mirrors physical feedback; `light-02` through `light-04` are independently controllable digital fixtures prepared for future physical channels.
 - A direct, isolated low-voltage digital feedback wire on GPIO 19 confirms LED voltage. Command and detection remain separate.
 - In-memory history is authoritative for this demonstrator; a repository boundary permits later SQLite/time-series storage.
 

@@ -10,6 +10,44 @@
     400.0,
     150.0
   ],
+  "doors": [
+    {
+      "id": "door-01",
+      "side": "south",
+      "offset_mm": -1400
+    },
+    {
+      "id": "door-02",
+      "side": "south",
+      "offset_mm": 1400
+    }
+  ],
+  "lights": [
+    {
+      "id": "light-01",
+      "x_mm": -2000,
+      "y_mm": -1800,
+      "source": "physical"
+    },
+    {
+      "id": "light-02",
+      "x_mm": 2000,
+      "y_mm": -1800,
+      "source": "digital"
+    },
+    {
+      "id": "light-03",
+      "x_mm": -2000,
+      "y_mm": 1800,
+      "source": "digital"
+    },
+    {
+      "id": "light-04",
+      "x_mm": 2000,
+      "y_mm": 1800,
+      "source": "digital"
+    }
+  ],
   "components": [
     {
       "name": "base-q1",
