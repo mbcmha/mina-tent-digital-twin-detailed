@@ -1,0 +1,409 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "check": "required output count",
+      "passed": true,
+      "detail": "25 STL files"
+    },
+    {
+      "check": "roof-frame.stl: mesh structure",
+      "passed": true,
+      "detail": "12 facets"
+    },
+    {
+      "check": "roof-frame.stl: positive dimensions",
+      "passed": true,
+      "detail": "[210.0, 6.0, 6.0]"
+    },
+    {
+      "check": "roof-frame.stl: build plate",
+      "passed": true,
+      "detail": "[210.0, 6.0]"
+    },
+    {
+      "check": "power-enclosure.stl: mesh structure",
+      "passed": true,
+      "detail": "12 facets"
+    },
+    {
+      "check": "power-enclosure.stl: positive dimensions",
+      "passed": true,
+      "detail": "[80.0, 45.0, 28.0]"
+    },
+    {
+      "check": "power-enclosure.stl: build plate",
+      "passed": true,
+      "detail": "[80.0, 45.0]"
+    },
+    {
+      "check": "door-01.stl: mesh structure",
+      "passed": true,
+      "detail": "12 facets"
+    },
+    {
+      "check": "door-01.stl: positive dimensions",
+      "passed": true,
+      "detail": "[46.8, 1.6, 103.4]"
+    },
+    {
+      "check": "door-01.stl: build plate",
+      "passed": true,
+      "detail": "[46.8, 1.6]"
+    },
+    {
+      "check": "magnet-connector.stl: mesh structure",
+      "passed": true,
+      "detail": "12 facets"
+    },
+    {
+      "check": "magnet-connector.stl: positive dimensions",
+      "passed": true,
+      "detail": "[12.0, 12.0, 4.0]"
+    },
+    {
+      "check": "magnet-connector.stl: build plate",
+      "passed": true,
+      "detail": "[12.0, 12.0]"
+    },
+    {
+      "check": "door-02.stl: mesh structure",
+      "passed": true,
+      "detail": "12 facets"
+    },
+    {
+      "check": "door-02.stl: positive dimensions",
+      "passed": true,
+      "detail": "[46.8, 1.6, 103.4]"
+    },
+    {
+      "check": "door-02.stl: build plate",
+      "passed": true,
+      "detail": "[46.8, 1.6]"
+    },
+    {
+      "check": "intermediate-post.stl: mesh structure",
+      "passed": true,
+      "detail": "12 facets"
+    },
+    {
+      "check": "intermediate-post.stl: positive dimensions",
+      "passed": true,
+      "detail": "[6.0, 6.0, 150.0]"
+    },
+    {
+      "check": "intermediate-post.stl: build plate",
+      "passed": true,
+      "detail": "[6.0, 6.0]"
+    },
+    {
+      "check": "sensor-enclosure.stl: mesh structure",
+      "passed": true,
+      "detail": "12 facets"
+    },
+    {
+      "check": "sensor-enclosure.stl: positive dimensions",
+      "passed": true,
+      "detail": "[24.0, 18.0, 12.0]"
+    },
+    {
+      "check": "sensor-enclosure.stl: build plate",
+      "passed": true,
+      "detail": "[24.0, 18.0]"
+    },
+    {
+      "check": "roof-shell-right.stl: mesh structure",
+      "passed": true,
+      "detail": "12 facets"
+    },
+    {
+      "check": "roof-shell-right.stl: positive dimensions",
+      "passed": true,
+      "detail": "[200.0, 205.0, 1.6]"
+    },
+    {
+      "check": "roof-shell-right.stl: build plate",
+      "passed": true,
+      "detail": "[200.0, 205.0]"
+    },
+    {
+      "check": "roof-shell-left.stl: mesh structure",
+      "passed": true,
+      "detail": "12 facets"
+    },
+    {
+      "check": "roof-shell-left.stl: positive dimensions",
+      "passed": true,
+      "detail": "[200.0, 205.0, 1.6]"
+    },
+    {
+      "check": "roof-shell-left.stl: build plate",
+      "passed": true,
+      "detail": "[200.0, 205.0]"
+    },
+    {
+      "check": "bed-placeholder.stl: mesh structure",
+      "passed": true,
+      "detail": "12 facets"
+    },
+    {
+      "check": "bed-placeholder.stl: positive dimensions",
+      "passed": true,
+      "detail": "[95.0, 38.0, 8.0]"
+    },
+    {
+      "check": "bed-placeholder.stl: build plate",
+      "passed": true,
+      "detail": "[95.0, 38.0]"
+    },
+    {
+      "check": "light-housing.stl: mesh structure",
+      "passed": true,
+      "detail": "12 facets"
+    },
+    {
+      "check": "light-housing.stl: positive dimensions",
+      "passed": true,
+      "detail": "[24.0, 24.0, 8.0]"
+    },
+    {
+      "check": "light-housing.stl: build plate",
+      "passed": true,
+      "detail": "[24.0, 24.0]"
+    },
+    {
+      "check": "esp32-enclosure.stl: mesh structure",
+      "passed": true,
+      "detail": "12 facets"
+    },
+    {
+      "check": "esp32-enclosure.stl: positive dimensions",
+      "passed": true,
+      "detail": "[65.0, 45.0, 24.0]"
+    },
+    {
+      "check": "esp32-enclosure.stl: build plate",
+      "passed": true,
+      "detail": "[65.0, 45.0]"
+    },
+    {
+      "check": "base-q4.stl: mesh structure",
+      "passed": true,
+      "detail": "12 facets"
+    },
+    {
+      "check": "base-q4.stl: positive dimensions",
+      "passed": true,
+      "detail": "[200.0, 200.0, 2.0]"
+    },
+    {
+      "check": "base-q4.stl: build plate",
+      "passed": true,
+      "detail": "[200.0, 200.0]"
+    },
+    {
+      "check": "alignment-pin.stl: mesh structure",
+      "passed": true,
+      "detail": "12 facets"
+    },
+    {
+      "check": "alignment-pin.stl: positive dimensions",
+      "passed": true,
+      "detail": "[5.0, 5.0, 16.0]"
+    },
+    {
+      "check": "alignment-pin.stl: build plate",
+      "passed": true,
+      "detail": "[5.0, 5.0]"
+    },
+    {
+      "check": "perimeter-beam.stl: mesh structure",
+      "passed": true,
+      "detail": "12 facets"
+    },
+    {
+      "check": "perimeter-beam.stl: positive dimensions",
+      "passed": true,
+      "detail": "[210.0, 6.0, 6.0]"
+    },
+    {
+      "check": "perimeter-beam.stl: build plate",
+      "passed": true,
+      "detail": "[210.0, 6.0]"
+    },
+    {
+      "check": "base-q3.stl: mesh structure",
+      "passed": true,
+      "detail": "12 facets"
+    },
+    {
+      "check": "base-q3.stl: positive dimensions",
+      "passed": true,
+      "detail": "[200.0, 200.0, 2.0]"
+    },
+    {
+      "check": "base-q3.stl: build plate",
+      "passed": true,
+      "detail": "[200.0, 200.0]"
+    },
+    {
+      "check": "base-q2.stl: mesh structure",
+      "passed": true,
+      "detail": "12 facets"
+    },
+    {
+      "check": "base-q2.stl: positive dimensions",
+      "passed": true,
+      "detail": "[200.0, 200.0, 2.0]"
+    },
+    {
+      "check": "base-q2.stl: build plate",
+      "passed": true,
+      "detail": "[200.0, 200.0]"
+    },
+    {
+      "check": "base-q1.stl: mesh structure",
+      "passed": true,
+      "detail": "12 facets"
+    },
+    {
+      "check": "base-q1.stl: positive dimensions",
+      "passed": true,
+      "detail": "[200.0, 200.0, 2.0]"
+    },
+    {
+      "check": "base-q1.stl: build plate",
+      "passed": true,
+      "detail": "[200.0, 200.0]"
+    },
+    {
+      "check": "floor-surface.stl: mesh structure",
+      "passed": true,
+      "detail": "12 facets"
+    },
+    {
+      "check": "floor-surface.stl: positive dimensions",
+      "passed": true,
+      "detail": "[200.0, 200.0, 1.6]"
+    },
+    {
+      "check": "floor-surface.stl: build plate",
+      "passed": true,
+      "detail": "[200.0, 200.0]"
+    },
+    {
+      "check": "switch-enclosure.stl: mesh structure",
+      "passed": true,
+      "detail": "12 facets"
+    },
+    {
+      "check": "switch-enclosure.stl: positive dimensions",
+      "passed": true,
+      "detail": "[40.0, 28.0, 22.0]"
+    },
+    {
+      "check": "switch-enclosure.stl: build plate",
+      "passed": true,
+      "detail": "[40.0, 28.0]"
+    },
+    {
+      "check": "door-frame.stl: mesh structure",
+      "passed": true,
+      "detail": "12 facets"
+    },
+    {
+      "check": "door-frame.stl: positive dimensions",
+      "passed": true,
+      "detail": "[62.0, 6.0, 111.0]"
+    },
+    {
+      "check": "door-frame.stl: build plate",
+      "passed": true,
+      "detail": "[62.0, 6.0]"
+    },
+    {
+      "check": "wall-panel.stl: mesh structure",
+      "passed": true,
+      "detail": "12 facets"
+    },
+    {
+      "check": "wall-panel.stl: positive dimensions",
+      "passed": true,
+      "detail": "[200.0, 1.6, 135.0]"
+    },
+    {
+      "check": "wall-panel.stl: build plate",
+      "passed": true,
+      "detail": "[200.0, 1.6]"
+    },
+    {
+      "check": "corner-post.stl: mesh structure",
+      "passed": true,
+      "detail": "12 facets"
+    },
+    {
+      "check": "corner-post.stl: positive dimensions",
+      "passed": true,
+      "detail": "[6.0, 6.0, 150.0]"
+    },
+    {
+      "check": "corner-post.stl: build plate",
+      "passed": true,
+      "detail": "[6.0, 6.0]"
+    },
+    {
+      "check": "demo-wall-transparent.stl: mesh structure",
+      "passed": true,
+      "detail": "12 facets"
+    },
+    {
+      "check": "demo-wall-transparent.stl: positive dimensions",
+      "passed": true,
+      "detail": "[200.0, 1.6, 82.5]"
+    },
+    {
+      "check": "demo-wall-transparent.stl: build plate",
+      "passed": true,
+      "detail": "[200.0, 1.6]"
+    },
+    {
+      "check": "cable-channel.stl: mesh structure",
+      "passed": true,
+      "detail": "12 facets"
+    },
+    {
+      "check": "cable-channel.stl: positive dimensions",
+      "passed": true,
+      "detail": "[100.0, 8.0, 6.0]"
+    },
+    {
+      "check": "cable-channel.stl: build plate",
+      "passed": true,
+      "detail": "[100.0, 8.0]"
+    },
+    {
+      "check": "scale correctness",
+      "passed": true,
+      "detail": "[400.0, 400.0, 150.0]"
+    },
+    {
+      "check": "door opening",
+      "passed": true,
+      "detail": "configured parametric width"
+    },
+    {
+      "check": "roof removable",
+      "passed": true,
+      "detail": "configuration"
+    },
+    {
+      "check": "cable channel",
+      "passed": true,
+      "detail": "3 mm"
+    }
+  ],
+  "limitations": [
+    "STLs are validated analytically as closed boxes; no external manifold engine was available.",
+    "Unsupported-overhang analysis is conservative and must be confirmed in a slicer."
+  ]
+}

@@ -1,0 +1,86 @@
+solid power-enclosure
+ facet normal 0.0 0.0 1.0
+  outer loop
+   vertex -40.0 -22.5 -14.0
+   vertex 40.0 -22.5 -14.0
+   vertex 40.0 22.5 -14.0
+  endloop
+ endfacet
+ facet normal 0.0 0.0 1.0
+  outer loop
+   vertex -40.0 -22.5 -14.0
+   vertex 40.0 22.5 -14.0
+   vertex -40.0 22.5 -14.0
+  endloop
+ endfacet
+ facet normal 0.0 0.0 -1.0
+  outer loop
+   vertex -40.0 -22.5 14.0
+   vertex 40.0 22.5 14.0
+   vertex 40.0 -22.5 14.0
+  endloop
+ endfacet
+ facet normal 0.0 0.0 -1.0
+  outer loop
+   vertex -40.0 -22.5 14.0
+   vertex -40.0 22.5 14.0
+   vertex 40.0 22.5 14.0
+  endloop
+ endfacet
+ facet normal 0.0 1.0 0.0
+  outer loop
+   vertex -40.0 -22.5 -14.0
+   vertex -40.0 -22.5 14.0
+   vertex 40.0 -22.5 14.0
+  endloop
+ endfacet
+ facet normal 0.0 1.0 0.0
+  outer loop
+   vertex -40.0 -22.5 -14.0
+   vertex 40.0 -22.5 14.0
+   vertex 40.0 -22.5 -14.0
+  endloop
+ endfacet
+ facet normal -1.0 0.0 0.0
+  outer loop
+   vertex 40.0 -22.5 -14.0
+   vertex 40.0 -22.5 14.0
+   vertex 40.0 22.5 14.0
+  endloop
+ endfacet
+ facet normal -1.0 0.0 0.0
+  outer loop
+   vertex 40.0 -22.5 -14.0
+   vertex 40.0 22.5 14.0
+   vertex 40.0 22.5 -14.0
+  endloop
+ endfacet
+ facet normal 0.0 -1.0 0.0
+  outer loop
+   vertex 40.0 22.5 -14.0
+   vertex 40.0 22.5 14.0
+   vertex -40.0 22.5 14.0
+  endloop
+ endfacet
+ facet normal 0.0 -1.0 0.0
+  outer loop
+   vertex 40.0 22.5 -14.0
+   vertex -40.0 22.5 14.0
+   vertex -40.0 22.5 -14.0
+  endloop
+ endfacet
+ facet normal 1.0 0.0 -0.0
+  outer loop
+   vertex -40.0 22.5 -14.0
+   vertex -40.0 22.5 14.0
+   vertex -40.0 -22.5 14.0
+  endloop
+ endfacet
+ facet normal 1.0 0.0 0.0
+  outer loop
+   vertex -40.0 22.5 -14.0
+   vertex -40.0 -22.5 14.0
+   vertex -40.0 -22.5 -14.0
+  endloop
+ endfacet
+endsolid

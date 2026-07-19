@@ -1,0 +1,37 @@
+{
+  "plate-01": [
+    "base-q1",
+    "base-q2",
+    "base-q3",
+    "base-q4",
+    "floor-surface",
+    "corner-post"
+  ],
+  "plate-02": [
+    "intermediate-post",
+    "perimeter-beam",
+    "roof-frame",
+    "roof-shell-left",
+    "roof-shell-right",
+    "wall-panel"
+  ],
+  "plate-03": [
+    "door-frame",
+    "door-01",
+    "door-02",
+    "light-housing",
+    "esp32-enclosure",
+    "cable-channel"
+  ],
+  "plate-04": [
+    "sensor-enclosure",
+    "switch-enclosure",
+    "power-enclosure",
+    "alignment-pin",
+    "magnet-connector",
+    "bed-placeholder"
+  ],
+  "plate-05": [
+    "demo-wall-transparent"
+  ]
+}

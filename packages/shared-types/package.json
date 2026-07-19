@@ -1,0 +1,1 @@
+{"name":"@mina/shared-types","version":"1.0.0","type":"module","main":"src/index.ts","types":"src/index.ts","dependencies":{"zod":"^3.24.1"},"scripts":{"build":"tsc -p tsconfig.json","typecheck":"tsc -p tsconfig.json --noEmit","test":"vitest run --passWithNoTests"},"devDependencies":{"vitest":"^2.1.8","typescript":"^5.7.3"}}

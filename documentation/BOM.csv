@@ -1,0 +1,13 @@
+item,component,function,suggested_specification,quantity,alternative,cost_category,notes
+1,ESP32 board,Sensing and networking,ESP32-WROOM USB dev board,1,ESP32-S3,medium,Confirm pinout
+2,White LED,Internal light,3.0-3.3 V LED or 5 V module,1,Short LED strip,low,Current-limit
+3,Resistor,LED current limiting,220 ohm 0.25 W verify for LED,1,Module integrated,low,Calculate for LED
+4,Toggle switch,Physical command,Low-voltage SPST,1,Pushbutton,low,Debounced
+5,Feedback divider,Safe GPIO sense,10k/20k as required,2,Optocoupler,low,Never exceed 3.3 V
+6,Current sensor,Future verification,Low-current DC module,0-1,LDR or photodiode,medium,Optional
+7,Wire and connectors,Removable wiring,24-26 AWG keyed plugs,1 set,JST,low,Colour-code
+8,USB cable and supply,SELV power,Certified 5 V USB 2 A,1 each,Power bank,medium,No mains in model
+9,Breadboard and protoboard,Prototype and final circuit,Small,1 each,Custom PCB,low,Secure final board
+10,Fasteners and magnets,Modular assembly,M2/M3 and 6 mm NdFeB,1 set,Snap fits,low,Magnets optional
+11,Filament,Structure and membrane,White or natural PLA/PETG,1-2 kg,Transparent PLA,medium,Dry before printing
+12,Heat-shrink and hardware,Insulation and strain relief,Assorted,1 set,Braided sleeve,low,Required at joints

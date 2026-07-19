@@ -1,0 +1,244 @@
+{
+  "scale": 20,
+  "fullScaleMm": [
+    8000,
+    8000,
+    3000
+  ],
+  "modelMm": [
+    400.0,
+    400.0,
+    150.0
+  ],
+  "components": [
+    {
+      "name": "base-q1",
+      "dimensionsMm": [
+        200.0,
+        200.0,
+        2
+      ],
+      "quantity": 1
+    },
+    {
+      "name": "base-q2",
+      "dimensionsMm": [
+        200.0,
+        200.0,
+        2
+      ],
+      "quantity": 1
+    },
+    {
+      "name": "base-q3",
+      "dimensionsMm": [
+        200.0,
+        200.0,
+        2
+      ],
+      "quantity": 1
+    },
+    {
+      "name": "base-q4",
+      "dimensionsMm": [
+        200.0,
+        200.0,
+        2
+      ],
+      "quantity": 1
+    },
+    {
+      "name": "floor-surface",
+      "dimensionsMm": [
+        200,
+        200,
+        1.6
+      ],
+      "quantity": 1
+    },
+    {
+      "name": "corner-post",
+      "dimensionsMm": [
+        6.0,
+        6.0,
+        150.0
+      ],
+      "quantity": 4
+    },
+    {
+      "name": "intermediate-post",
+      "dimensionsMm": [
+        6.0,
+        6.0,
+        150.0
+      ],
+      "quantity": 2
+    },
+    {
+      "name": "perimeter-beam",
+      "dimensionsMm": [
+        210,
+        6.0,
+        6.0
+      ],
+      "quantity": 2
+    },
+    {
+      "name": "roof-frame",
+      "dimensionsMm": [
+        210,
+        6.0,
+        6.0
+      ],
+      "quantity": 2
+    },
+    {
+      "name": "roof-shell-left",
+      "dimensionsMm": [
+        200.0,
+        205,
+        1.6
+      ],
+      "quantity": 1
+    },
+    {
+      "name": "roof-shell-right",
+      "dimensionsMm": [
+        200.0,
+        205,
+        1.6
+      ],
+      "quantity": 1
+    },
+    {
+      "name": "wall-panel",
+      "dimensionsMm": [
+        200.0,
+        1.6,
+        135.0
+      ],
+      "quantity": 2
+    },
+    {
+      "name": "door-frame",
+      "dimensionsMm": [
+        62.0,
+        6.0,
+        111.0
+      ],
+      "quantity": 1
+    },
+    {
+      "name": "door-01",
+      "dimensionsMm": [
+        46.8,
+        1.6,
+        103.4
+      ],
+      "quantity": 1
+    },
+    {
+      "name": "door-02",
+      "dimensionsMm": [
+        46.8,
+        1.6,
+        103.4
+      ],
+      "quantity": 1
+    },
+    {
+      "name": "light-housing",
+      "dimensionsMm": [
+        24,
+        24,
+        8
+      ],
+      "quantity": 1
+    },
+    {
+      "name": "esp32-enclosure",
+      "dimensionsMm": [
+        65,
+        45,
+        24
+      ],
+      "quantity": 1
+    },
+    {
+      "name": "cable-channel",
+      "dimensionsMm": [
+        100,
+        8,
+        6
+      ],
+      "quantity": 1
+    },
+    {
+      "name": "sensor-enclosure",
+      "dimensionsMm": [
+        24,
+        18,
+        12
+      ],
+      "quantity": 1
+    },
+    {
+      "name": "switch-enclosure",
+      "dimensionsMm": [
+        40,
+        28,
+        22
+      ],
+      "quantity": 1
+    },
+    {
+      "name": "power-enclosure",
+      "dimensionsMm": [
+        80,
+        45,
+        28
+      ],
+      "quantity": 1
+    },
+    {
+      "name": "alignment-pin",
+      "dimensionsMm": [
+        5,
+        5,
+        16
+      ],
+      "quantity": 1
+    },
+    {
+      "name": "magnet-connector",
+      "dimensionsMm": [
+        12,
+        12,
+        4
+      ],
+      "quantity": 1
+    },
+    {
+      "name": "bed-placeholder",
+      "dimensionsMm": [
+        95,
+        38,
+        8
+      ],
+      "quantity": 1
+    },
+    {
+      "name": "demo-wall-transparent",
+      "dimensionsMm": [
+        200.0,
+        1.6,
+        82.5
+      ],
+      "quantity": 1
+    }
+  ],
+  "unsupportedExports": {
+    "STEP": "CadQuery/OpenCascade not installed",
+    "3MF": "3MF library not installed; STL source provided"
+  }
+}
