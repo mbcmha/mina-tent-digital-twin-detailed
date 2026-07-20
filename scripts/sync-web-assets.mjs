@@ -4,6 +4,7 @@ import {join,resolve} from "node:path";
 const root=resolve(import.meta.dirname,"..");const target=join(root,"apps/web/public/downloads");
 rmSync(target,{recursive:true,force:true});mkdirSync(target,{recursive:true});
 cpSync(join(root,"cad/exports/glb/tent-web.glb"),join(target,"tent-web.glb"));
+cpSync(join(root,"cad/exports/glb/mina-tent-detailed.glb"),join(target,"mina-tent-detailed.glb"));
 cpSync(join(root,"cad/exports/obj/tent-assembled.obj"),join(target,"tent-assembled.obj"));
 cpSync(join(root,"cad/exports/geometry-metadata.json"),join(target,"geometry-metadata.json"));
 
